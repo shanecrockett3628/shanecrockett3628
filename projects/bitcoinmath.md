@@ -1,12 +1,16 @@
-# BitcoinMath.org
+# BitcoinMath | Making Financial Literacy Interactive
 
-**Interactive financial modeling · Bitcoin education · AI-assisted product development**
+**Interactive financial education · Financial modeling · AI assisted product development**
 
 [**Explore the live calculator library**](https://bitcoinmath.org/calculators/) · [Back to the projects overview](../README.md)
 
-## Why I built it
+## The problem
 
-Financial decisions often come down to tradeoffs that are difficult to understand from an article, spreadsheet, or one-size-fits-all recommendation. I built **BitcoinMath.org** to make those tradeoffs tangible: change the assumptions, see the math, and explore how different choices play out over time.
+Concepts such as debt, credit, lending, compounding growth, inflation and Bitcoin can be difficult to understand, especially when they interact to shape real financial decisions. Traditional educational resources often explain these concepts without giving people practical tools to explore them.
+
+## The solution
+
+I built **BitcoinMath.org**, a public educational platform that makes financial concepts tangible through interactive calculators, transparent assumptions, scenario modeling and visual explanations. Rather than simply telling people how these concepts work, the platform lets them change assumptions, see the math and explore how different choices play out over time.
 
 The goal is not to predict Bitcoin's price or tell people what to do. It's to make complex financial scenarios more approachable through interactive, transparent models.
 
@@ -45,12 +49,18 @@ My role spans product direction, financial scenario design, user experience, web
 
 The hard part isn't only building a calculator interface. It's making the underlying assumptions, risk exposures, and limitations legible enough that someone can challenge and learn from the model.
 
-## What this demonstrates
+## The business value
+
+The platform gives people a practical way to build financial understanding, challenge assumptions and independently compare scenarios. It demonstrates my ability to translate complex financial questions into working, accessible educational tools.
 
 - **Problem identification:** Turn a complicated subject into a focused, useful product.
-- **Technical fluency:** Coordinate AI-assisted development, financial logic, and interactive web experiences.
-- **Systems thinking:** Connect inputs, calculation rules, risk conditions, visualizations, and explanations.
-- **End-to-end execution:** Move from idea to a publicly accessible product, then continuously improve it.
+- **Technical fluency:** Coordinate AI assisted development, financial logic and interactive web experiences.
+- **Systems thinking:** Connect inputs, calculation rules, risk conditions, visualizations and explanations.
+- **End to end execution:** Move from a concept to a publicly accessible product.
+
+## Related research: MoneyFlow-iQ
+
+A related staging prototype explores how publicly available monetary and banking system data can make the mechanics of money and liquidity easier to understand. It reflects the same financial education approach and is not presented as a separate launched product.
 
 ## Visual walkthrough
 

@@ -1,52 +1,60 @@
-# LocalSEO-iQ
+# LocalSEO-iQ | Making Local Search Intelligence Accessible
 
-**Local search intelligence for independent businesses · Private-source SaaS, in development**
-
-LocalSEO-iQ measures how a local business shows up when nearby customers search, explains why in plain English, and turns the findings into a prioritized plan. It's built for owners of one or two locations who want to understand and improve their local search presence themselves, or hand the work to their own staff.
+**AI assisted SaaS development · Small business intelligence**
 
 [← Back to the projects overview](../README.md)
+
+## The problem
+
+While helping someone build a medspa consulting business, I discovered a challenge shared by local businesses across industries. Owners understood the importance of being found in their local market but lacked the data, technical knowledge and practical guidance to improve their search visibility. For many small businesses, a $1,500 monthly agency engagement was difficult to justify.
+
+## The solution
+
+I designed and built LocalSEO-iQ, a local search intelligence and optimization platform that combines professional search data, competitive benchmarking, actionable recommendations and weekly progress tracking in one intuitive experience.
+
+I established GitHub code repositories and Railway infrastructure, coordinated multiple AI development agents across Claude and ChatGPT, and integrated established data and AI services. My work encompassed the product strategy, data architecture, measurement methodology, user experience and testing.
 
 ## How it works
 
-| | |
+The platform was designed to help small business owners answer five practical questions:
+
+| Question | Intelligence delivered |
 | --- | --- |
-| **Freemium** | A free scan in under a minute: one search checked from 10 real locations around the business, plus a first read on its listing, website, authority and customer experience. The result is a Growth Profile in plain language. |
-| **Premium** | A full scan of four searches from the same 10 locations on Google Maps and Google Search (80 checks), the four pillars below, competitor comparisons and AI search visibility. The result is a dashboard with an Action Plan, Fix Briefs and a library of vetted citation sources. |
-| **Weekly** | The same full scan runs every week. Progress is tracked against the starting scan and summarized in a weekly email. |
+| Where do I stand? | Local search visibility and an understandable view of business performance. |
+| Who is ahead of me, and why? | Competitive benchmarking against businesses appearing in relevant local searches. |
+| What should I fix first? | Prioritized findings drawing on the business's Google Business Profile, website and authority signals. |
+| How do I fix it? | Practical Fix Briefs explaining the findings and the recommended steps. |
+| Is it working? | Recurring measurement and progress reporting to track changes over time. |
 
-**What's measured:** Search Visibility (where the business ranks) plus four pillars, grouped by whether they help a business *get found* or *get chosen*:
-
-- **Getting found:** Google Business Profile · Website (on-page SEO) · Domain Authority & Trust
-- **Getting chosen:** Conversion Readiness (how easy it is to call, book or visit)
-
-## Screens
+## Product screenshots
 
 The screens below show a real November 2026 scan of a Seattle sports bar. The business is renamed **Stainer's Sports Bar** and competitor names are masked. Scores and rankings are as measured. Premium screens are from the beta dashboard.
 
-![Freemium on a phone: one-question intake, the live scan, and the Growth Profile result](../assets/localseo-iq/freemium-phone.png)
+![Freemium on a phone: one-question intake, the live scan and the Growth Profile result](../assets/localseo-iq/freemium-phone.png)
 
-*Freemium: intake, the scan in progress, and the result.*
+*Freemium: intake, scan in progress and Growth Profile results.*
 
-![Premium on a phone: Overview, search visibility from 10 spots, and a finding with its Fix Brief](../assets/localseo-iq/premium-phone.png)
+![Premium on a phone: Overview, search visibility from 10 spots and a finding with its Fix Brief](../assets/localseo-iq/premium-phone.png)
 
-*Premium on a phone: Overview, search visibility across 10 spots, and a finding leading to its Fix Brief.*
+*Premium: mobile dashboard, search visibility and a finding leading to its Fix Brief.*
 
-![Premium on desktop: pillar scores, Growth Profile, the top 5 competitors and the Action Plan](../assets/localseo-iq/premium-desktop.png)
+![Premium desktop dashboard: pillar scores, Growth Profile, competitors and Action Plan](../assets/localseo-iq/premium-desktop.png)
 
-*Premium on desktop: the same data with room to work.*
+*Premium: desktop dashboard combining measurements, competitor context and recommended improvements.*
 
-## Under the hood
+## Technologies
 
 | Area | Approach |
 | --- | --- |
-| Data | Google search and business data, website crawling and performance, authority and link data, and AI assistant answers, from established third-party providers |
-| Processing | Python measurement and scoring; Node.js API and services |
-| Orchestration | Background workers, Redis queues, MongoDB |
-| Front end | Phone-first web app; React dashboard |
-| Build | Product, UX and engineering directed by me, built with Claude as an AI engineering agent |
+| Development | GitHub repositories and AI development workflows with Claude and ChatGPT |
+| Data and AI services | DataForSEO, Moz, SerpAPI, Google Places and OpenAI |
+| Processing and application services | Python and Node.js |
+| Infrastructure and orchestration | Railway, background workers, Redis and MongoDB |
+| Front end | Mobile friendly web application and React dashboard |
 
-## Status
+## The business value
 
-In development, preparing for a first group of customers. The application, its source and customer data are private.
+Small business owners can better understand their competitive position, decide which improvements deserve their attention, and follow practical guidance without depending on an expensive SEO agency. The goal is to put professional intelligence and useful tools directly in their hands.
 
-[← Back to the projects overview](../README.md)
+[Explore LocalSEO-iQ](https://localseo-iq.com) · [Back to the projects overview](../README.md)
+

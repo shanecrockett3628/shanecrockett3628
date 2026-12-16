@@ -1,43 +1,35 @@
 # Shane Crockett
 
-**Growth & strategy leader | AI-enabled product builder | Financial services & enterprise technology**
+**Commercial Leader | AI Enabled Product Builder | Enterprise Technology**
 
-My career has centered on business growth, strategic partnerships, and financial services. Increasingly, I use AI and modern development tools to turn business problems into working products: defining the opportunity, setting requirements, directing AI-assisted engineering, and validating the results.
+I've spent more than 20 years helping businesses solve problems through technology. Increasingly, I leverage AI, data, APIs and modern development tools to design and build solutions myself.
 
-I'm also a **Co-Owner of Murder Hornet Hot Sauce**, focused on **Growth, Operational Optimization & Financial Strategy**. The projects below reflect a practical approach to AI: **identify a problem, build a solution, and make it useful.**
+The projects below are selected examples of how I've applied these capabilities to real business challenges across financial services, commercial intelligence, business operations and product development.
 
-## Featured projects
+## Featured case study
 
-### Murder Hornet Command Center — AI-enabled business operations
+### SALT Lending | From Market Signals to Sales Intelligence
 
-**From fragmented sales and financial data to a dependable operating view.** I led the build of a secure, mobile-first command center connecting Shopify, Faire, Square, QuickBooks Online, and inventory reporting. I owned the business requirements, product direction, data validation, and deployment, working with Claude as an AI engineering agent.
+Identifying institutional prospects in the digital asset market required more than traditional contact databases. I designed and built an intelligence workflow connecting public corporate disclosures, Slack alerts, Claude research and ZoomInfo contact data to help identify relevant companies, understand their needs and engage the right people with tailored messaging.
 
-[**Explore the case study and screenshots →**](projects/mhhs-command-center.md) · Application and source repository: private
+[<img src="assets/salt/salt-prospect-intelligence-workflow.png" alt="SALT prospect intelligence workflow connecting SEC EDGAR, Slack and ZoomInfo with Claude research and human led outreach" width="900">](projects/salt-prospect-intelligence.md)
 
-[<img src="assets/mhhs-command-center/home-desktop.png" alt="Murder Hornet Command Center executive dashboard using illustrative data" width="760">](projects/mhhs-command-center.md)
+**[Explore the case study →](projects/salt-prospect-intelligence.md)**
 
-### LocalSEO-iQ — AI-assisted SaaS product development
+## Additional selected work
 
-**Local search intelligence for independent businesses.** A privately developed SaaS platform that measures how a business shows up in local search, explains why in plain English, and turns the findings into a prioritized plan the owner can work weekly. The work spans product strategy, data methodology, technical integrations, UX and ongoing testing.
-
-[**See how it works →**](projects/localseo-iq.md) · Application source repository: private
-
-[<img src="assets/localseo-iq/premium-desktop.png" alt="LocalSEO-iQ Premium dashboard overview for a renamed sample business" width="760">](projects/localseo-iq.md)
-
-### BitcoinMath.org — Interactive financial modeling
-
-**Turning complex financial questions into hands-on tools.** I created a public library of interactive calculators that help users explore saving, borrowing, retirement, income strategies, and Bitcoin-related financial decisions. Visitors can adjust assumptions, compare scenarios, and see how the math changes.
-
-[**Explore the case study and screenshots →**](projects/bitcoinmath.md) · [**Try the live calculators →**](https://bitcoinmath.org/calculators/)
-
-[<img src="assets/bitcoinmath/retirement-model.jpg" alt="BitcoinMath twenty-year retirement model showing peak Bitcoin requirement, loan-to-value alternatives, and interactive chart" width="760">](projects/bitcoinmath.md)
+| Project | Problem and solution |
+| --- | --- |
+| [<img src="assets/localseo-iq/premium-desktop.png" width="250" alt="LocalSEO-iQ dashboard with local search visibility, competitor insights and recommended fixes">](projects/localseo-iq.md) | **[LocalSEO-iQ](projects/localseo-iq.md)** · Local search intelligence<br><br>Built a SaaS platform to give small business owners professional search data, competitive intelligence and practical guidance without the cost of a traditional SEO agency.<br><br>[Case study](projects/localseo-iq.md) · [Website](https://localseo-iq.com) |
+| [<img src="assets/bitcoinmath/retirement-model.jpg" width="250" alt="BitcoinMath interactive retirement financial model with assumptions and projections">](projects/bitcoinmath.md) | **[BitcoinMath](projects/bitcoinmath.md)** · Interactive financial education<br><br>Built financial modeling and educational tools that make complex concepts like debt, credit, lending, compounding growth, inflation and Bitcoin more accessible.<br><br>[Case study](projects/bitcoinmath.md) · [Live calculators](https://bitcoinmath.org/calculators/) |
+| [<img src="assets/mhhs-command-center/home-desktop.png" width="250" alt="Murder Hornet Command Center executive dashboard with illustrative operating data">](projects/mhhs-command-center.md) | **[Murder Hornet Command Center](projects/mhhs-command-center.md)** · Business intelligence<br><br>Integrated fragmented financial, ecommerce, sales and inventory data into a secure dashboard supporting production planning and a single view of business health and performance.<br><br>[Case study](projects/mhhs-command-center.md) |
 
 ## How I build
 
-- **Start with the business challenge:** Define the user problem, the opportunity, and what success looks like.
-- **Use AI to accelerate execution:** Translate business requirements into design, engineering, analysis, testing, and iterative improvements.
-- **Stay accountable for results:** Check the data, logic, assumptions, edge cases, and user experience before trusting the output.
+- **Identify the problem.** Start with the business need and define what a useful outcome looks like.
+- **Design the solution.** Translate business requirements into data, workflows, product decisions and user experiences.
+- **Leverage AI and technology.** Coordinate development agents, integrate data services and build functional products.
+- **Validate and deliver.** Test the logic, data quality and usability, then refine and deploy.
 
----
+The portfolio demonstrates product thinking, AI fluency and practical execution. Proprietary source code, client data and internal financial records are not published.
 
-**Portfolio note:** These pages showcase product thinking, architecture, design, and practical AI fluency. Proprietary code, credentials, customer data, and internal financial records are not published here.
